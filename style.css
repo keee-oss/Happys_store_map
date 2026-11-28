@@ -1,0 +1,329 @@
+/* ページ全体 */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* ヘッダー */
+header {
+    background-color: #e60012;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* メイン画面 */
+main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* 検索ボックス */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+/* 入力欄 */
+input {
+    flex: 1;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* 検索ボタン */
+button {
+    padding: 15px 25px;
+    background-color: #e60012;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 検索結果 */
+#result {
+    background-color: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* 商品一覧 */
+.product-list-section {
+    background-color: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.product-list-section h2 {
+    border-bottom: 2px solid #e60012;
+    padding-bottom: 10px;
+}
+
+#productList > div {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+#productList h3 {
+    margin-bottom: 5px;
+}
+
+#productList p {
+    margin-top: 5px;
+    color: #666;
+}
+
+/* 商品一覧のボタン */
+.product-item button {
+    margin: 5px 5px 5px 0;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 編集ボタン */
+.product-item button:first-of-type {
+    background-color: #3498db;
+    color: white;
+}
+
+/* 削除ボタン */
+.product-item button:last-of-type {
+    background-color: #e60012;
+    color: white;
+}
+
+/* 売り場ごとの表示 */
+.location-group {
+    background-color: #f8f8f8;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* 売り場名 */
+.location-group summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px;
+    color: #333;
+}
+
+/* 商品一覧 */
+.location-group .product-item {
+    background-color: white;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+/* 商品名 */
+.location-group h4 {
+    margin: 5px 0 10px;
+}
+
+/* ボタン */
+.location-group button {
+    margin-right: 8px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.location-group button:first-of-type {
+    background-color: #3498db;
+    color: white;
+}
+
+.location-group button:last-of-type {
+    background-color: #e60012;
+    color: white;
+}
+
+/* =========================
+   スマホ・画面サイズ対応
+========================= */
+
+/* ページ全体 */
+* {
+    box-sizing: border-box;
+}
+
+/* メイン画面 */
+main {
+    width: 100%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* 商品検索欄 */
+.search-box {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.search-box input {
+    min-width: 0;
+}
+
+/* 商品登録欄 */
+.register-box {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.register-box input {
+    min-width: 0;
+}
+
+/* 売り場ごとの表示 */
+.location-group {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   スマートフォン用
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    /* 検索欄 */
+    .search-box {
+        gap: 6px;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 13px 10px;
+        font-size: 14px;
+    }
+
+    .search-box button {
+        padding: 12px 15px;
+        white-space: nowrap;
+    }
+
+    /* 商品登録欄 */
+    .register-box {
+        flex-direction: column;
+    }
+
+    .register-box input,
+    .register-box button {
+        width: 100%;
+        padding: 13px;
+    }
+
+    /* 検索結果 */
+    #result {
+        padding: 15px;
+    }
+
+    /* 商品一覧 */
+    .product-list-section {
+        padding: 15px;
+    }
+
+    .location-group {
+        padding: 10px;
+    }
+
+    .location-group summary {
+        font-size: 16px;
+        padding: 10px 5px;
+    }
+
+    /* 商品カード */
+    .location-group .product-item {
+        padding: 12px;
+    }
+
+    /* 編集・削除ボタン */
+    .location-group button {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+}
+
+/* 検索結果の商品カード */
+.search-result-item {
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #eeeeee;
+}
+
+/* 商品名 */
+.search-result-item h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+/* 売り場ラベル */
+.location-badge {
+    display: inline-block;
+    background-color: #fff0f0;
+    color: #d00000;
+    border: 1px solid #e60012;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* スマホ用 */
+@media screen and (max-width: 600px) {
+    .search-result-item h3 {
+        font-size: 18px;
+    }
+
+    .location-badge {
+        font-size: 13px;
+    }
+}

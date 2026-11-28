@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ハピーズ津島店 商品案内</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>(試作中)ハピーズ津島店 商品案内</h1>
+        <p>お探しの商品を検索してください</p>
+    </header>
+
+    <main>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="商品名を入力してください">
+            <button id="searchButton">検索</button>
+        </div>
+
+        <div id="result">
+            <p>ここに検索結果が表示されます。</p>
+        </div>
+                <!-- 商品登録エリア -->
+        <section class="admin-section">
+
+            <h2>商品登録・管理</h2>
+
+            <div class="register-box">
+
+                <input
+                    type="text"
+                    id="productName"
+                    placeholder="商品名を入力"
+                >
+
+                <input
+                    type="text"
+                    id="productLocation"
+                    placeholder="売り場を入力"
+                >
+
+                <button id="addProductButton">
+                    商品を登録
+                </button>
+
+            </div>
+
+            <div id="adminMessage"></div>
+
+            <!-- 登録商品一覧 -->
+<section class="product-list-section">
+
+    <h2>登録商品一覧</h2>
+
+    <div id="productList">
+        商品情報を読み込んでいます。
+    </div>
+
+</section>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
